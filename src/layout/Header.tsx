@@ -5,6 +5,7 @@ import { useCart } from '../context/CartContext'
 
 export default function Header() {
   const navigate = useNavigate()
+  
   const { isAdmin, logout } = useAuth()
   const { totalItems } = useCart()
 
